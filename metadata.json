@@ -1,0 +1,6 @@
+{
+  "name": "ChartFlow Academy",
+  "description": "Free, no-login Kenyan Stock Market (NSE) education academy with beginner guides, interactive video quizzes, profit & fee calculator, searchable glossary, and a local lesson studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

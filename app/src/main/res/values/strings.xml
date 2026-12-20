@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ChartFlow Academy</string>
+    <string name="badge_free_no_login">Free • No Login</string>
+    <string name="disclaimer_text">Educational purposes only — not personalized financial advice. Always verify fees and market rules with a CMA-licensed broker before investing.</string>
+</resources>
